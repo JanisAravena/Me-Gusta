@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>Me Gusta (Core)</title>
+</head>
+
+<body>
+    <header>
+        <h2>Network</h2>
+    </header>
+    <div class="container">
+        <section class="contenedor-derecha">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqVg_URh9Mvrm3NYaTlCUyiM7r382ohELc1g&s"
+                alt="Foto de perfil">
+            <h3>Adrien Desplatz</h3>
+        </section>
+        <main class="contenedor-izquierda">
+            <h1>Your Feed</h1>
+            <div class="post">
+                <div class="post-texto">
+                    <h3>Linn O.</h3>
+                    <p>
+                        Acabo de configurar este nuevo bot de Discord,
+                        cuéntame que opinan ustedes.
+                        <a href="#">link</a>
+                    </p>
+                </div>
+                <div class="post-likes">
+                    <span id="likes-1">0 like(s)</span>
+                    <button class="like-button" onclick="darLike1()">
+                        Like
+                    </button>
+                </div>
+            </div>
+            <div class="post">
+                <div class="post-texto">
+                    <h3>Lina K.</h3>
+                    <p>
+                        Acabo de terminar este
+                        <a href="#">nuevo comic</a>
+                        denle un vistazo.
+                    </p>
+                </div>
+                <div class="post-likes">
+                    <span id="likes-2">0 like(s)</span>
+                    <button class="like-button" onclick="darLike2()">
+                        Like
+                    </button>
+                </div>
+            </div>
+            <div class="post">
+                <div class="post-texto">
+                    <h3>Mateo H.</h3>
+                    <p>
+                        No puedo dejar de escuchar este
+                        <a href="#">album</a>
+                        ¿A quién más le gusta?
+                    </p>
+                </div>
+                <div class="post-likes">
+                    <span id="likes-3">0 like(s)</span>
+                    <button class="like-button" onclick="darLike3()">
+                        Like
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
